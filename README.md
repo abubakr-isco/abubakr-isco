@@ -1,12 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:1f6feb&height=170&text=Abubakr%20Bahronov&fontSize=44&fontColor=ffffff&fontAlignY=42&desc=Full-Stack%20Developer%20%C2%B7%20Python%20%2F%20Django%20%C2%B7%20React&descSize=18&descAlignY=70" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:7aa2f7&height=180&section=header&text=Abubakr%20Bahronov&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=Full-Stack%20Web%20Developer&descAlignY=58&descSize=18" width="100%" />
+
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=7AA2F7&center=true&vCenter=true&width=600&lines=Django+%2B+DRF+backends;React+%2B+TypeScript+frontends;CRM+systems+for+real+businesses;Telegram+bots+%26+AI+agents" alt="Typing SVG" />
+</a>
 
 <br>
 
-<img src="https://img.shields.io/badge/Open%20to%20work-Junior%20%2F%20Junior%2B-2ea043?style=for-the-badge" /> <img src="https://img.shields.io/badge/Experience-1%20year%20commercial-1f6feb?style=for-the-badge" /> <img src="https://img.shields.io/badge/Location-Samarkand%2C%20Uzbekistan-30363d?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Open%20to%20work-Junior%20%2F%20Junior%2B-2ea043?style=for-the-badge" /> <img src="https://img.shields.io/badge/Experience-1%20year%20commercial-7aa2f7?style=for-the-badge" /> <img src="https://img.shields.io/badge/Location-Samarkand%2C%20Uzbekistan-30363d?style=for-the-badge" />
 
-<a href="https://t.me/isco_lancaster"><img src="https://img.shields.io/badge/Telegram-Write%20me-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" /></a> <a href="mailto:abubakrbahronov@gmail.com"><img src="https://img.shields.io/badge/Email-Write%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a> <a href="https://my-resume-fyhl.onrender.com"><img src="https://img.shields.io/badge/Portfolio-Visit-1f6feb?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+<a href="https://t.me/isco_lancaster"><img src="https://img.shields.io/badge/Telegram-Write%20me-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" /></a> <a href="mailto:abubakrbahronov@gmail.com"><img src="https://img.shields.io/badge/Email-Write%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a> <a href="https://my-resume-fyhl.onrender.com"><img src="https://img.shields.io/badge/Portfolio-Visit-7aa2f7?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 
 </div>
 
