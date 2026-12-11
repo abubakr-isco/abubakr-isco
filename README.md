@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0b1a,100:7c6cff&height=170&text=Abubakr%20Bahronov&fontSize=44&fontColor=ffffff&fontAlignY=42&desc=Full-Stack%20Developer%20%C2%B7%20Python%20%2F%20Django%20%C2%B7%20React&descSize=18&descAlignY=70" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:1f6feb&height=170&text=Abubakr%20Bahronov&fontSize=44&fontColor=ffffff&fontAlignY=42&desc=Full-Stack%20Developer%20%C2%B7%20Python%20%2F%20Django%20%C2%B7%20React&descSize=18&descAlignY=70" width="100%" />
 
 <br>
 
-<img src="https://img.shields.io/badge/Open%20to%20work-Junior%20%2F%20Junior%2B-2ea043?style=for-the-badge" /> <img src="https://img.shields.io/badge/Experience-1%20year%20commercial-7c6cff?style=for-the-badge" /> <img src="https://img.shields.io/badge/Location-Samarkand%2C%20Uzbekistan-30363d?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Open%20to%20work-Junior%20%2F%20Junior%2B-2ea043?style=for-the-badge" /> <img src="https://img.shields.io/badge/Experience-1%20year%20commercial-1f6feb?style=for-the-badge" /> <img src="https://img.shields.io/badge/Location-Samarkand%2C%20Uzbekistan-30363d?style=for-the-badge" />
 
-<a href="https://t.me/isco_lancaster"><img src="https://img.shields.io/badge/Telegram-Write%20me-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" /></a> <a href="mailto:abubakrbahronov@gmail.com"><img src="https://img.shields.io/badge/Email-Write%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a> <a href="https://my-resume-fyhl.onrender.com"><img src="https://img.shields.io/badge/Portfolio-Visit-7c6cff?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+<a href="https://t.me/isco_lancaster"><img src="https://img.shields.io/badge/Telegram-Write%20me-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" /></a> <a href="mailto:abubakrbahronov@gmail.com"><img src="https://img.shields.io/badge/Email-Write%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a> <a href="https://my-resume-fyhl.onrender.com"><img src="https://img.shields.io/badge/Portfolio-Visit-1f6feb?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 
 </div>
 
