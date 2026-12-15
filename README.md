@@ -20,7 +20,7 @@
 
 I'm a full-stack developer with **1 year of commercial experience**. I build websites and internal tools for real businesses, from the UI to the database.
 
-- 🚀 **4 production projects shipped for clients:** a US trucking company, a restaurant chain, a web studio and a travel agency
+- 🚀 **4 production projects shipped:** a US trucking company, a freight news site, a restaurant chain and a travel agency
 - 🧩 **I can work on both sides:** responsive frontends in HTML / CSS / JS / React, and backends in Python / Django / DRF / PostgreSQL
 - ✅ **I write tests and document my code.** My latest pet project has 150 automated tests
 - 📈 **I learn fast:** I went from HTML to Django backends and React + TypeScript in about a year
@@ -59,14 +59,14 @@ Menu with search and prices, cart with delivery or pickup, branch selection, tab
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://www.fluxenweb.org"><img src="assets/fluxen.jpg" width="100%" /></a>
+<a href="https://usfreightreview.com"><img src="assets/usfreight.jpg" width="100%" /></a>
 
-**[FluxenWeb](https://www.fluxenweb.org)**: digital studio<br>
-<sub>**Role:** Frontend</sub>
+**[US Freight Review](https://usfreightreview.com)**: freight & trucking news<br>
+<sub>**Role:** Full-stack</sub>
 
-Studio website: layout, responsive design and interactive animations.
+Daily news on US freight and trucking: FMCSA rules, the market, drivers, carriers and brokers, in English, Russian and Uzbek.
 
-`HTML` `CSS` `JavaScript`
+`Next.js` `React`
 
 </td>
 <td width="50%" valign="top">
